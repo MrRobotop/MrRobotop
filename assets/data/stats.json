@@ -7,8 +7,8 @@
     "dataset_downloads": 336,
     "dataset_downloads_30d": 33,
     "datasets": 1,
-    "model_downloads": 2844,
-    "model_downloads_30d": 131,
+    "model_downloads": 2846,
+    "model_downloads_30d": 122,
     "models": 28,
     "projects": {
       "Other": {
@@ -21,7 +21,7 @@
       },
       "VeriSci": {
         "datasets": 0,
-        "models": 2352
+        "models": 2354
       }
     },
     "spaces": 2
@@ -35,5 +35,5 @@
     "downloads": 538,
     "packages": 2
   },
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }
