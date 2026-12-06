@@ -4,11 +4,11 @@
     "stars": 74
   },
   "hf": {
-    "dataset_downloads": 359,
-    "dataset_downloads_30d": 51,
+    "dataset_downloads": 360,
+    "dataset_downloads_30d": 52,
     "datasets": 1,
-    "model_downloads": 2881,
-    "model_downloads_30d": 117,
+    "model_downloads": 2887,
+    "model_downloads_30d": 122,
     "models": 28,
     "projects": {
       "Other": {
@@ -16,12 +16,12 @@
         "models": 0
       },
       "SchemaSage": {
-        "datasets": 359,
-        "models": 500
+        "datasets": 360,
+        "models": 505
       },
       "VeriSci": {
         "datasets": 0,
-        "models": 2381
+        "models": 2382
       }
     },
     "spaces": 2
@@ -35,5 +35,5 @@
     "downloads": 545,
     "packages": 2
   },
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 }
