@@ -4,11 +4,11 @@
     "stars": 74
   },
   "hf": {
-    "dataset_downloads": 365,
+    "dataset_downloads": 366,
     "dataset_downloads_30d": 56,
     "datasets": 1,
-    "model_downloads": 2890,
-    "model_downloads_30d": 114,
+    "model_downloads": 2891,
+    "model_downloads_30d": 110,
     "models": 28,
     "projects": {
       "Other": {
@@ -16,12 +16,12 @@
         "models": 0
       },
       "SchemaSage": {
-        "datasets": 365,
+        "datasets": 366,
         "models": 505
       },
       "VeriSci": {
         "datasets": 0,
-        "models": 2385
+        "models": 2386
       }
     },
     "spaces": 2
@@ -29,11 +29,11 @@
   "preprints": 4,
   "pypi": {
     "by_package": {
-      "clap-family": 300,
-      "toploss": 247
+      "clap-family": 302,
+      "toploss": 248
     },
-    "downloads": 547,
+    "downloads": 550,
     "packages": 2
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
