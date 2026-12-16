@@ -5,10 +5,10 @@
   },
   "hf": {
     "dataset_downloads": 373,
-    "dataset_downloads_30d": 57,
+    "dataset_downloads_30d": 56,
     "datasets": 1,
     "model_downloads": 2922,
-    "model_downloads_30d": 119,
+    "model_downloads_30d": 116,
     "models": 28,
     "projects": {
       "Other": {
@@ -29,10 +29,10 @@
   "preprints": 4,
   "pypi": {
     "by_package": {
-      "clap-family": 304,
-      "toploss": 249
+      "clap-family": 308,
+      "toploss": 250
     },
-    "downloads": 553,
+    "downloads": 558,
     "packages": 2
   },
   "updated": "2026-12-16"
