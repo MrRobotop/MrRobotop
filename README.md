@@ -22,7 +22,7 @@ I build AI systems that have to be right: evaluation for LLM agents, evidence-ba
 <!-- STATS:START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="Live stats: 3,295 Hugging Face downloads (172 in the last 30 days), 28 models, 74 GitHub stars across 73 public repos, 558 PyPI downloads, 4 preprints. Updated 16 Dec 2026." src="assets/stats-light.svg" width="100%">
+  <img alt="Live stats: 3,295 Hugging Face downloads (172 in the last 30 days), 28 models, 74 GitHub stars across 73 public repos, 560 PyPI downloads, 4 preprints. Updated 17 Dec 2026." src="assets/stats-light.svg" width="100%">
 </picture>
 
 <details>
@@ -34,10 +34,10 @@ I build AI systems that have to be right: evaluation for LLM agents, evidence-ba
 | Hugging Face downloads, last 30 days | 172 |
 | Models, datasets, Spaces | 28, 1, 2 |
 | GitHub stars | 74 across 73 public repos |
-| PyPI downloads, excluding mirrors | 558 (toploss 250 · clap-family 308) |
+| PyPI downloads, excluding mirrors | 560 (toploss 252 · clap-family 308) |
 | Preprints | 4 (2026, on Zenodo) |
 
-Updated 16 Dec 2026; refreshed daily by GitHub Actions.
+Updated 17 Dec 2026; refreshed daily by GitHub Actions.
 
 </details>
 <!-- STATS:END -->

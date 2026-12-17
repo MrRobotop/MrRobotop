@@ -30,10 +30,10 @@
   "pypi": {
     "by_package": {
       "clap-family": 308,
-      "toploss": 250
+      "toploss": 252
     },
-    "downloads": 558,
+    "downloads": 560,
     "packages": 2
   },
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
