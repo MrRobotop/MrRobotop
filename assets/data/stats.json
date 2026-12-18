@@ -4,11 +4,11 @@
     "stars": 74
   },
   "hf": {
-    "dataset_downloads": 373,
+    "dataset_downloads": 377,
     "dataset_downloads_30d": 56,
     "datasets": 1,
     "model_downloads": 2922,
-    "model_downloads_30d": 116,
+    "model_downloads_30d": 107,
     "models": 28,
     "projects": {
       "Other": {
@@ -16,7 +16,7 @@
         "models": 0
       },
       "SchemaSage": {
-        "datasets": 373,
+        "datasets": 377,
         "models": 526
       },
       "VeriSci": {
@@ -35,5 +35,5 @@
     "downloads": 560,
     "packages": 2
   },
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }
