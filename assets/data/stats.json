@@ -7,8 +7,8 @@
     "dataset_downloads": 384,
     "dataset_downloads_30d": 52,
     "datasets": 1,
-    "model_downloads": 2930,
-    "model_downloads_30d": 104,
+    "model_downloads": 2946,
+    "model_downloads_30d": 115,
     "models": 28,
     "projects": {
       "Other": {
@@ -17,11 +17,11 @@
       },
       "SchemaSage": {
         "datasets": 384,
-        "models": 527
+        "models": 535
       },
       "VeriSci": {
         "datasets": 0,
-        "models": 2403
+        "models": 2411
       }
     },
     "spaces": 2
@@ -30,10 +30,10 @@
   "pypi": {
     "by_package": {
       "clap-family": 310,
-      "toploss": 255
+      "toploss": 256
     },
-    "downloads": 565,
+    "downloads": 566,
     "packages": 2
   },
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
