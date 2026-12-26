@@ -5,10 +5,10 @@
   },
   "hf": {
     "dataset_downloads": 385,
-    "dataset_downloads_30d": 52,
+    "dataset_downloads_30d": 50,
     "datasets": 1,
-    "model_downloads": 2966,
-    "model_downloads_30d": 133,
+    "model_downloads": 2967,
+    "model_downloads_30d": 132,
     "models": 28,
     "projects": {
       "Other": {
@@ -21,7 +21,7 @@
       },
       "VeriSci": {
         "datasets": 0,
-        "models": 2421
+        "models": 2422
       }
     },
     "spaces": 2
@@ -35,5 +35,5 @@
     "downloads": 567,
     "packages": 2
   },
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
