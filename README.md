@@ -22,7 +22,7 @@ I build AI systems that have to be right: evaluation for LLM agents, evidence-ba
 <!-- STATS:START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="Live stats: 3,357 Hugging Face downloads (178 in the last 30 days), 28 models, 74 GitHub stars across 73 public repos, 572 PyPI downloads, 4 preprints. Updated 27 Dec 2026." src="assets/stats-light.svg" width="100%">
+  <img alt="Live stats: 3,382 Hugging Face downloads (200 in the last 30 days), 28 models, 74 GitHub stars across 73 public repos, 574 PyPI downloads, 4 preprints. Updated 28 Dec 2026." src="assets/stats-light.svg" width="100%">
 </picture>
 
 <details>
@@ -30,14 +30,14 @@ I build AI systems that have to be right: evaluation for LLM agents, evidence-ba
 
 | Metric | Value |
 | :-- | :-- |
-| Hugging Face downloads, all time | 3,357 (VeriSci models 2,424 · SchemaSage models 545 · Datasets 388) |
-| Hugging Face downloads, last 30 days | 178 |
+| Hugging Face downloads, all time | 3,382 (VeriSci models 2,429 · SchemaSage models 557 · Datasets 396) |
+| Hugging Face downloads, last 30 days | 200 |
 | Models, datasets, Spaces | 28, 1, 2 |
 | GitHub stars | 74 across 73 public repos |
-| PyPI downloads, excluding mirrors | 572 (toploss 258 · clap-family 314) |
+| PyPI downloads, excluding mirrors | 574 (toploss 259 · clap-family 315) |
 | Preprints | 4 (2026, on Zenodo) |
 
-Updated 27 Dec 2026; refreshed daily by GitHub Actions.
+Updated 28 Dec 2026; refreshed daily by GitHub Actions.
 
 </details>
 <!-- STATS:END -->
