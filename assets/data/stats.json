@@ -7,8 +7,8 @@
     "dataset_downloads": 396,
     "dataset_downloads_30d": 60,
     "datasets": 1,
-    "model_downloads": 2986,
-    "model_downloads_30d": 140,
+    "model_downloads": 2988,
+    "model_downloads_30d": 141,
     "models": 28,
     "projects": {
       "Other": {
@@ -17,11 +17,11 @@
       },
       "SchemaSage": {
         "datasets": 396,
-        "models": 557
+        "models": 558
       },
       "VeriSci": {
         "datasets": 0,
-        "models": 2429
+        "models": 2430
       }
     },
     "spaces": 2
@@ -35,5 +35,5 @@
     "downloads": 574,
     "packages": 2
   },
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }
